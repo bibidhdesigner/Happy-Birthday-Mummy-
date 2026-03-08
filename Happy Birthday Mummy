@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Happy Birthday Binita Khatri Mummy | wish</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(145deg, #ffd9e8 0%, #ffb6c1 40%, #fba0b9 80%, #ff8da1 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+      position: relative;
+      scroll-behavior: smooth;
+    }
+
+    /* floating particles / hearts / confetti (viral animations) */
+    .floating-particle {
+      position: fixed;
+      pointer-events: none;
+      z-index: 5;
+      opacity: 0.6;
+      user-select: none;
+      color: #ffecf0;
+      font-size: 1.4rem;
+      animation: floatUp 8s linear infinite, sway 4s ease-in-out infinite;
+      top: -10%;
+      left: 0;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0.7; }
+      100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+    }
+    @keyframes sway {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(25px); }
+    }
+
+    .confetti-particle {
+      position: fixed;
+      top: -10px;
+      width: 10px;
+      height: 10px;
+      background: #ffecbb;
+      clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 100% 80%, 80% 100%, 20% 100%, 0% 80%, 0% 20%);
+      z-index: 4;
+      opacity: 0.8;
+      animation: confettiFall 5s linear forwards;
+    }
+
+    @keyframes confettiFall {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(110vh) rotate(720deg); opacity: 0.2; }
+    }
+
+    /* main container */
+    .site-wrapper {
+      position: relative;
+      z-index: 10;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* ----- hero section full screen ----- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      border-radius: 0 0 3rem 3rem;
+      background: rgba(0,0,0,0.2); /* fallback */
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.2);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      margin-bottom: 2rem;
+      overflow: hidden;
+      border: 1px solid rgba(255,220,240,0.5);
+    }
+
+    .hero-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background-image: url('https://files.catbox.moe/thg3ul.jpg');
+      background-size: cover;
+      background-position: center 30%;
+      background-repeat: no-repeat;
+      z-index: -2;
+      filter: brightness(0.8) saturate(1.2);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: radial-gradient(circle at 20% 50%, rgba(255,120,160,0.2), rgba(10,10,20,0.5));
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      padding: 2rem;
+      background: rgba(255, 245, 250, 0.2);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 3rem;
+      border: 1px solid rgba(255,255,255,0.6);
+      box-shadow: 0 20px 40px rgba(233, 30, 99, 0.3), 0 0 30px rgba(255, 182, 193, 0.7);
+      margin: 1.5rem;
+      animation: fadeGlow 3s infinite alternate;
+    }
+
+    @keyframes fadeGlow {
+      0% { box-shadow: 0 20px 40px rgba(233, 30, 99, 0.3), 0 0 30px #ffb6c1; }
+      100% { box-shadow: 0 25px 50px rgba(255, 64, 129, 0.7), 0 0 60px #ff9eb5; }
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 13vw, 5.5rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #fff6fb;
+      text-shadow: 0 0 12px #ff99aa, 0 0 30px #ff4d6d, 2px 4px 20px rgba(0,0,0,0.5);
+      animation: glowPulse 2.2s infinite ease-in-out;
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+
+    @keyframes glowPulse {
+      0% { text-shadow: 0 0 12px #ffb3c6, 0 0 30px #ff4d6d, 0 0 45px #c2185b; }
+      50% { text-shadow: 0 0 25px #ffe6f0, 0 0 55px #ff1a4f, 0 0 80px #ffb3c6; }
+      100% { text-shadow: 0 0 12px #ffb3c6, 0 0 30px #ff4d6d, 0 0 45px #c2185b; }
+    }
+
+    .glow-name {
+      background: linear-gradient(145deg, #fff0f5, #ffeef2);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      filter: drop-shadow(0 0 18px #ff4d6d);
+    }
+
+    .subtitle {
+      font-size: clamp(1.2rem, 5vw, 2rem);
+      color: #fff2f5;
+      text-shadow: 2px 2px 10px #d6336c;
+      margin-top: 1rem;
+      backdrop-filter: blur(4px);
+      background: rgba(0,0,0,0.1);
+      padding: 0.5rem 2rem;
+      border-radius: 60px;
+      display: inline-block;
+    }
+
+    .subtitle small {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    /* messages typing area (glass) */
+    .message-zone {
+      background: rgba(255, 240, 245, 0.3);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 3rem;
+      padding: 2.2rem 2rem;
+      margin: 3rem auto 2rem;
+      max-width: 900px;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: 0 20px 35px rgba(220, 20, 60, 0.3);
+    }
+
+    #typing-message {
+      min-height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .dynamic-text {
+      font-size: clamp(1.3rem, 6vw, 2.2rem);
+      font-weight: 500;
+      color: #2f0f1a;
+      text-shadow: 0 2px 5px rgba(255,255,240,0.8);
+      background: rgba(255,255,255,0.5);
+      padding: 1.2rem 1.8rem;
+      border-radius: 60px;
+      line-height: 1.5;
+      border-left: 6px solid #ff3366;
+      box-shadow: 0 0 25px #ffb6c1;
+      transition: background 0.2s;
+      white-space: pre-wrap;
+      word-break: break-word;
+      width: 100%;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 4px;
+      height: 1.8rem;
+      background-color: #b3003c;
+      margin-left: 8px;
+      animation: blink 1s step-end infinite;
+      vertical-align: middle;
+    }
+    @keyframes blink { 0%,100% { opacity:1 } 50% { opacity:0 } }
+
+    /* heart shape gallery */
+    .gallery-section {
+      margin: 5rem 0;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      color: #fff0f3;
+      text-shadow: 0 0 20px #ff3366;
+      margin-bottom: 2rem;
+      background: rgba(0,0,0,0.1);
+      padding: 0.5rem 2rem;
+      display: inline-block;
+      border-radius: 60px;
+      backdrop-filter: blur(4px);
+    }
+
+    .heart-grid {
+      display: grid;
+      grid-template-columns: repeat(9, 1fr);  /* fine-grained for heart shape */
+      gap: 0.8rem;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1rem;
+      align-items: center;
+      justify-items: center;
+    }
+
+    .heart-item {
+      width: 100%;
+      aspect-ratio: 1/1;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(199, 21, 133, 0.5);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      background: #ffe6f0;
+      border: 3px solid rgba(255,255,255,0.8);
+      cursor: pointer;
+      opacity: 0;
+      animation: fadeInItem 0.5s forwards;
+    }
+
+    .heart-item:nth-child(1) { animation-delay: 0.02s; }
+    .heart-item:nth-child(2) { animation-delay: 0.05s; }
+    .heart-item:nth-child(3) { animation-delay: 0.08s; } /* all get staggered */
+
+    @keyframes fadeInItem {
+      0% { opacity: 0; transform: scale(0.7); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+
+    .heart-item:hover {
+      transform: scale(1.08) rotate(1deg);
+      box-shadow: 0 0 30px #ffb6c1, 0 0 60px #ff9eb5;
+      border-color: #fff;
+    }
+
+    .heart-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;  /* no crop */
+      background: #ffd9e2;
+      display: block;
+      transition: transform 0.5s;
+    }
+
+    .heart-item:hover img {
+      transform: scale(1.1);
+    }
+
+    /* lightbox modal */
+    .lightbox {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(20, 5, 15, 0.9);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      padding: 2rem;
+    }
+
+    .lightbox.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .lightbox-content {
+      max-width: 90vw;
+      max-height: 85vh;
+      object-fit: contain;
+      background: transparent;
+      border-radius: 30px;
+      box-shadow: 0 0 50px #ff99bb;
+      border: 3px solid white;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 30px; right: 40px;
+      font-size: 3.5rem;
+      color: white;
+      cursor: pointer;
+      background: rgba(0,0,0,0.3);
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+      border: 2px solid white;
+      transition: 0.2s;
+    }
+    .lightbox-close:hover {
+      background: #ff3366;
+      transform: scale(1.1);
+    }
+
+    /* music toggle minimalist */
+    .music-control {
+      position: fixed;
+      bottom: 20px; right: 20px;
+      background: rgba(255,240,245,0.7);
+      backdrop-filter: blur(12px);
+      padding: 14px;
+      border-radius: 50px;
+      border: 2px solid white;
+      box-shadow: 0 0 25px #ff8da1;
+      z-index: 200;
+      font-size: 1.2rem;
+      color: #b22b5a;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* footer */
+    .footer {
+      text-align: center;
+      padding: 2rem 1rem 1rem;
+      font-size: 1.3rem;
+      color: #fce4ec;
+      text-shadow: 0 0 15px #ff1744;
+      background: rgba(0,0,0,0.05);
+      border-radius: 50px 50px 0 0;
+      margin-top: 5rem;
+      backdrop-filter: blur(4px);
+      border-top: 2px solid rgba(255,255,255,0.5);
+    }
+
+    /* heart shape positioning: classic pixel heart */
+    .heart-item { display: block; }
+    /* manual heart shape using grid column spans (heart pattern 9x7) */
+    .i1 { grid-column: 3 / span 1; } .i2 { grid-column: 4 / span 1; } .i3 { grid-column: 5 / span 1; } .i4 { grid-column: 6 / span 1; } .i5 { grid-column: 7 / span 1; }
+    .i6 { grid-column: 2 / span 1; } .i7 { grid-column: 3 / span 1; } .i8 { grid-column: 4 / span 1; } .i9 { grid-column: 5 / span 1; } .i10 { grid-column: 6 / span 1; } .i11 { grid-column: 7 / span 1; } .i12 { grid-column: 8 / span 1; }
+    .i13 { grid-column: 2 / span 1; } .i14 { grid-column: 3 / span 1; } .i15 { grid-column: 4 / span 1; } .i16 { grid-column: 5 / span 1; } .i17 { grid-column: 6 / span 1; } .i18 { grid-column: 7 / span 1; } .i19 { grid-column: 8 / span 1; }
+    .i20 { grid-column: 3 / span 1; } .i21 { grid-column: 4 / span 1; } .i22 { grid-column: 5 / span 1; } .i23 { grid-column: 6 / span 1; } .i24 { grid-column: 7 / span 1; }
+    .i25 { grid-column: 4 / span 1; } .i26 { grid-column: 5 / span 1; } .i27 { grid-column: 6 / span 1; }
+    .i28 { grid-column: 5 / span 1; }
+
+    /* assign all 14 images grid row as well */
+    .row1 { grid-row: 1; } .row2 { grid-row: 2; } .row3 { grid-row: 3; } .row4 { grid-row: 4; } .row5 { grid-row: 5; } .row6 { grid-row: 6; } .row7 { grid-row: 7; } .row8 { grid-row: 8; } 
+
+    /* mobile responsive: simplify heart to less columns */
+    @media (max-width: 650px) {
+      .heart-grid {
+        grid-template-columns: repeat(7, 1fr);
+        gap: 0.4rem;
+      }
+      /* re-assign via classes simplified - show love shape anyway (optional) but keep all images visible */
+      .heart-item { grid-column: auto !important; } /* fallback: all items visible as a grid, still beautiful */
+    }
+
+    /* responsiveness */
+    @media (max-width: 500px) {
+      .hero-content { padding: 1.5rem; }
+      .dynamic-text { font-size: 1.3rem; }
+    }
+
+    /* lazy load blur */
+    img[loading="lazy"] { background: #ffe2eb; }
+  </style>
+</head>
+<body>
+  <!-- falling hearts / confetti injected via JS -->
+  <div id="particle-field"></div>
+
+  <!-- lightbox modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <img id="lightbox-img" class="lightbox-content" src="" alt="enlarged">
+    <span class="lightbox-close" onclick="closeLightbox(event)">&times;</span>
+  </div>
+
+  <!-- fixed music toggle + autoplay -->
+  <audio id="bg-music" loop autoplay playsinline style="display:none">
+    <source src="https://actions.google.com/sounds/v1/alarms/dinner_bell_light.ogg" type="audio/ogg">
+    <!-- fallback: if that fails, we can't host, but we need music – using a silent webaudio? but browser may block autoplay. We'll use user interaction fallback but show toggle -->
+  </audio>
+  <div class="music-control" id="musicToggle">🔊 playing</div>
+
+  <div class="site-wrapper">
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>Happy Birthday <span class="glow-name">Binita Khatri</span></h1>
+        <div class="subtitle">
+          जन्मदिनको धेरै धेरै शुभकामना <br>
+          <small>many many happy returns</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- typing messages glassmorphism -->
+    <div class="message-zone">
+      <div id="typing-message">
+        <span id="typed-text" class="dynamic-text"></span><span class="cursor"></span>
+      </div>
+    </div>
+
+    <!-- heart gallery -->
+    <div class="gallery-section">
+      <h2 class="section-title">❤️  love gallery  ❤️</h2>
+      <div class="heart-grid" id="heartGallery">
+        <!-- images will be loaded via js but we put static + heart class arrangement for clarity -->
+        <!-- using data-src for lazy + actual src later -->
+      </div>
+    </div>
+
+    <footer class="footer">
+      Made with ❤️ | Dev Bibidh Bhandara
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      // ----- image list for gallery (heart shape) -----
+      const imageUrls = [
+        "https://files.catbox.moe/s0ryp8.jpg",
+        "https://files.catbox.moe/5tkmsa.jpg",
+        "https://files.catbox.moe/3dd1ex.jpg",
+        "https://files.catbox.moe/zg6fff.jpg",
+        "https://files.catbox.moe/pfww4b.jpg",
+        "https://files.catbox.moe/muqviu.jpg",
+        "https://files.catbox.moe/pxgizr.PNG",
+        "https://files.catbox.moe/xqmgxa.PNG",
+        "https://files.catbox.moe/2fi4d9.PNG",
+        "https://files.catbox.moe/zx66ml.PNG",
+        "https://files.catbox.moe/6tbdul.JPG",
+        "https://files.catbox.moe/jn2mvl.jpeg",
+        "https://files.catbox.moe/fnr645.jpeg",
+        "https://files.catbox.moe/xyk7uz.jpg"
+      ];
+
+      // heart shape arrangement: each object has row, col span class, index
+      // we will use 9 columns, 7 rows, total 14 images. Positions mimicking heart
+      const positions = [
+        { row: 1, col: 4 }, // i1
+        { row: 1, col: 6 }, // i2
+        { row: 2, col: 3 }, { row: 2, col: 4 }, { row: 2, col: 5 }, { row: 2, col: 6 }, { row: 2, col: 7 }, // i3-i7
+        { row: 3, col: 2 }, { row: 3, col: 3 }, { row: 3, col: 4 }, { row: 3, col: 5 }, { row: 3, col: 6 }, { row: 3, col: 7 }, { row: 3, col: 8 }, // i8-i14
+        // but we only have 14 images, adjust. Let's actually create 14 items using first 14 positions
+      ];
+
+      // Better: manually set 14 entries matching heart shape
+      const heartMap = [
+        {r:1, c:4}, {r:1, c:6},               // top two
+        {r:2, c:2}, {r:2, c:3}, {r:2, c:4}, {r:2, c:5}, {r:2, c:6}, {r:2, c:7}, {r:2, c:8},  // row2 wide (7 items)
+        {r:3, c:2}, {r:3, c:3}, {r:3, c:4}, {r:3, c:5}, {r:3, c:6}, {r:3, c:7}  // last 6 items
+      ]; // total = 2+7+6 = 15? wait 2+7=9 +6=15, we have 14 images. remove one: remove last item.
+      // final 14:
+      const finalMap = [
+        {r:1, c:4}, {r:1, c:6},
+        {r:2, c:2}, {r:2, c:3}, {r:2, c:4}, {r:2, c:5}, {r:2, c:6}, {r:2, c:7}, 
+        {r:3, c:2}, {r:3, c:3}, {r:3, c:4}, {r:3, c:5}, {r:3, c:6}, {r:3, c:7}  // 2+6+6 =14
+      ];
+
+      const gallery = document.getElementById('heartGallery');
+      gallery.innerHTML = ''; // clear
+
+      finalMap.forEach((pos, idx) => {
+        const item = document.createElement('div');
+        item.className = `heart-item row${pos.r}`;
+        // set grid column via style
+        item.style.gridRow = pos.r;
+        item.style.gridColumn = `${pos.c} / span 1`;
+        const img = document.createElement('img');
+        img.src = imageUrls[idx];           // directly load
+        img.loading = 'lazy';
+        img.alt = `Binita memory ${idx+1}`;
+        img.setAttribute('data-index', idx);
+        img.onclick = (e) => {
+          e.stopPropagation();
+          openLightbox(imageUrls[idx]);
+        };
+        item.appendChild(img);
+        gallery.appendChild(item);
+      });
+
+      // lightbox functions
+      window.openLightbox = function(url) {
+        document.getElementById('lightbox-img').src = url;
+        document.getElementById('lightbox').classList.add('active');
+      };
+
+      window.closeLightbox = function(e) {
+        if (e.target === document.getElementById('lightbox') || e.target.classList.contains('lightbox-close')) {
+          document.getElementById('lightbox').classList.remove('active');
+        }
+      };
+
+      // typing animation messages
+      const messages = [
+        "Happy Birthday to the most wonderful mother",
+        "Your love and sacrifices make our life beautiful",
+        "जन्मदिनको धेरै धेरै शुभकामना आमा Binita Khatri",
+        "तपाईं हाम्रो जीवनको सबैभन्दा ठूलो आशीर्वाद हुनुहुन्छ",
+        "May your life always be filled with happiness, health and love",
+        "We love you forever ❤️"
+      ];
+
+      let msgIndex = 0;
+      let charIndex = 0;
+      const typedSpan = document.getElementById('typed-text');
+
+      function typeNext() {
+        if (charIndex < messages[msgIndex].length) {
+          typedSpan.textContent += messages[msgIndex].charAt(charIndex);
+          charIndex++;
+          setTimeout(typeNext, 70);
+        } else {
+          // pause then erase after 2.5s
+          setTimeout(erase, 2000);
+        }
+      }
+
+      function erase() {
+        if (typedSpan.textContent.length > 0) {
+          typedSpan.textContent = typedSpan.textContent.slice(0, -1);
+          setTimeout(erase, 40);
+        } else {
+          // next message
+          msgIndex = (msgIndex + 1) % messages.length;
+          charIndex = 0;
+          setTimeout(typeNext, 200);
+        }
+      }
+
+      // start typing
+      setTimeout(() => typeNext(), 800);
+
+      // --- floating particles (hearts & confetti) viral ---
+      const particleContainer = document.getElementById('particle-field');
+      function createParticle() {
+        const isHeart = Math.random() > 0.4;
+        const el = document.createElement('div');
+        el.classList.add(isHeart ? 'floating-particle' : 'confetti-particle');
+        if (isHeart) {
+          el.innerHTML = ['❤️','🧡','💖','💗','💓','💕','❣️','♥️'][Math.floor(Math.random() * 6)];
+          el.style.left = Math.random() * 100 + '%';
+          el.style.fontSize = (16 + Math.random() * 30) + 'px';
+          el.style.animationDuration = (5 + Math.random() * 8) + 's, ' + (3 + Math.random() * 3) + 's';
+        } else {
+          // confetti
+          el.style.left = Math.random() * 100 + '%';
+          el.style.background = ['#ffb3c6','#ff99bb','#ffccd5','#ffd9b0','#fbafc0'][Math.floor(Math.random()*5)];
+          el.style.width = (6 + Math.random() * 12) + 'px';
+          el.style.height = (8 + Math.random() * 14) + 'px';
+          el.style.animationDuration = (3 + Math.random() * 4) + 's';
+        }
+        particleContainer.appendChild(el);
+        setTimeout(() => { if (el.parentNode) el.remove(); }, 12000);
+      }
+      setInterval(createParticle, 300);
+
+      // music autoplay hack (most browsers block autoplay)
+      const music = document.getElementById('bg-music');
+      const toggle = document.getElementById('musicToggle');
+      // try to play and if fails, show paused
+      music.volume = 0.4;
+      let playing = false;
+      function attemptPlay() {
+        music.play().then(() => {
+          playing = true;
+          toggle.innerHTML = '🔊 playing';
+        }).catch(() => {
+          playing = false;
+          toggle.innerHTML = '🔇 muted (click)';
+        });
+      }
+      attemptPlay();
+
+      toggle.addEventListener('click', () => {
+        if (music.paused) {
+          music.play().then(() => {
+            toggle.innerHTML = '🔊 playing';
+          }).catch(e => {});
+        } else {
+          music.pause();
+          toggle.innerHTML = '🔇 paused';
+        }
+      });
+
+      // extra: ensure music tries to start on first user touch
+      document.body.addEventListener('touchstart', function once() {
+        if (music.paused) {
+          music.play().catch(()=>{});
+        }
+        document.body.removeEventListener('touchstart', once);
+      }, { once: true });
+
+      // also for click anywhere small (avoid intrusive)
+      window.addEventListener('load', () => {
+        // if any interaction
+      });
+
+      // mobile resp. ensure heart items not broken - but if columns overflow we set min width
+      // no further needed
+
+      // fallback for lightbox click outside
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.getElementById('lightbox').classList.contains('active')) {
+          document.getElementById('lightbox').classList.remove('active');
+        }
+      });
+    })();
+  </script>
+
+  <!-- small style for heart grid fallback on narrow -->
+  <style>
+    @media (max-width: 650px) {
+      .heart-grid {
+        grid-template-columns: repeat(4, 1fr); 
+      }
+      .heart-item {
+        grid-column: auto !important;
+        grid-row: auto !important;
+      }
+    }
+    /* glassmorphism polish */
+    .music-control {
+      user-select: none;
+      transition: 0.2s;
+    }
+    .music-control:active { background: #ffb3c6; }
+  </style>
+</body>
+</html>
